@@ -11,7 +11,6 @@ public class Main{
             int count=0;
             int prev=0;
             int diff=0;
-            ArrayList<Integer> list=new ArrayList<>();
             for(int j=0;j<n;j++){
                 if((i&(1<<j))!=0){
                     if(count==0){
