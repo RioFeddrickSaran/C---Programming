@@ -8,12 +8,12 @@ public class Main{
         for(int i=0;i<n;i++){
             arr[i]=sc.nextInt();}
         for(int i=0;i<(1<<n);i++){
-            int min=Integer.MAX_VALUE,count=0;
+            int prev=Integer.MAX_VALUE,count=0;
             for(int j=0;j<n;j++){
                 if((i&(1<<j))!=0){
-                    if(min>arr[j]){
+                    if(prev>arr[j]){
                         count++;
-                        min=arr[j];}
+                        prev=arr[j];}
                     else break;}}
             max=Math.max(max,count);}
         System.out.print(max);}}
