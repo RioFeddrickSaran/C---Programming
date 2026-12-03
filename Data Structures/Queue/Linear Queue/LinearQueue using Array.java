@@ -28,12 +28,12 @@ public class Main{
             else front++;}
     void peek(){
         if(front==-1){
-            System.out.println("Queue Underflow");
+            System.out.println("Queue is Empty");
             return;}
         System.out.println(queue[front]);}
     void display(){
         if(front==-1){
-            System.out.println("Queue Underflow");
+            System.out.println("Queue is Empty");
             return;}
         for(int i=front;i<=rear;i++){
             System.out.print(queue[i]+" ");}}
