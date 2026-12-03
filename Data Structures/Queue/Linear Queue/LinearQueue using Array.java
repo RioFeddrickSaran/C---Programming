@@ -37,11 +37,13 @@ public class Main{
             return;}
         for(int i=front;i<=rear;i++){
             System.out.print(queue[i]+" ");}}
+        
     Boolean isEmpty(){
         return front==-1;}
     
     Boolean isFull(){
         return rear==size-1;}}
+    
     public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         System.out.print("Enter queue size: ");
