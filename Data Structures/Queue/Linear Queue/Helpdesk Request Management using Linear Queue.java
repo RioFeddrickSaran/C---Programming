@@ -16,8 +16,7 @@ public class Main{
         for(int i=0;i<m;i++){
             if (q.isEmpty()) System.out.println("Queue Underflow: No pending requests");
             else{
-            int x=q.poll();
-            System.out.println("Request " + x + " served");}}
+            System.out.println("Request " +q.poll()+ " served");}}
         System.out.print("Pending Requests: ");
         if(q.isEmpty()){
             System.out.println("No pending requests");} 
